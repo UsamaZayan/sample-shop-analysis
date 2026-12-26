@@ -1,0 +1,11 @@
+{
+  "orders": 9210,
+  "delivered_orders": 8366,
+  "sales": 407176.05,
+  "customers": 7150,
+  "duplicates": 226,
+  "test_orders": 11,
+  "help_button_bug": "2026-06-08",
+  "blanket_cost_up": "2026-09-01",
+  "slow_delivery_days": 5
+}

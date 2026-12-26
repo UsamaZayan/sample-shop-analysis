@@ -1,0 +1,4 @@
+__pycache__/
+data/shop.db
+data/cleaning.json
+data/findings.json
